@@ -16,6 +16,7 @@ jobs:
       - uses: lycheeverse/lychee-action@v2
         with:
           # FRED and the Google Cloud console are excluded: their servers break the checker's HTTP/2 connection although the pages work.
+          # cato.org PDFs are excluded: Cato's firewall refuses automated visitors (data-centre addresses); the files open in a browser.
           # Many publishers refuse automated visits (403) or rate-limit (429); a DOI that does not exist still fails (404).
-          args: --exclude "fred\.stlouisfed\.org" --exclude "console\.cloud\.google\.com" --timeout 40 --no-progress --max-retries 3 --accept 200,201,204,206,301,302,403,429 --user-agent "Mozilla/5.0 (link check)" README.md CONTRIBUTING.md
+          args: --exclude "fred\.stlouisfed\.org" --exclude "console\.cloud\.google\.com" --exclude "cato\.org/.*\.pdf" --timeout 40 --no-progress --max-retries 3 --accept 200,201,204,206,301,302,403,429 --user-agent "Mozilla/5.0 (link check)" README.md CONTRIBUTING.md
           fail: true
