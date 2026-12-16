@@ -21,6 +21,9 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf) - Satoshi Nakamoto (2008). The design the rest of this list studies.
 - [Bitcoin: Economics, Technology, and Governance](https://doi.org/10.1257/jep.29.2.213) - Böhme, Christin, Edelman and Moore, *Journal of Economic Perspectives* (2015). A readable survey of how the system works as an economic arrangement.
 - [Is Bitcoin a Real Currency? An Economic Appraisal](https://www.nber.org/papers/w19747) - Yermack, NBER working paper (2013). An early test of bitcoin against the textbook functions of money.
+- [Innovations in Payment Technologies and the Emergence of Digital Currencies](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q3/innovations-in-payment-technologies-and-the-emergence-of-digital-currencies) - Ali, Barrdear, Clews and Southgate, Bank of England *Quarterly Bulletin* (2014 Q3). A plain introduction to how Bitcoin combines a new money with a decentralised payment system.
+- [Bitcoin's Academic Pedigree](https://queue.acm.org/detail.cfm?id=3136559) - Narayanan and Clark, *ACM Queue* (2017). Where Bitcoin's parts came from in earlier research, and what was new in putting them together.
+- [Bitcoin and Cryptocurrency Technologies](https://bitcoinbook.cs.princeton.edu/) - Narayanan, Bonneau, Felten, Miller and Goldfeder, Princeton University Press (2016). A university textbook on how Bitcoin works, with chapters on mining incentives and the economics of the system; a free draft is on the book's site.
 
 ## Monetary economics and theory
 
@@ -29,11 +32,22 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [Bitcoin's Limited Adoption Problem](https://doi.org/10.1016/j.jfineco.2022.01.003) - Hinzen, John and Saleh, *Journal of Financial Economics* (2022). Why congestion and settlement delays limit adoption as a payment system.
 - [Decentralizing Money: Bitcoin Prices and Blockchain Security](https://doi.org/10.1093/rfs/hhaa149) - Pagnotta, *Review of Financial Studies* (2022). How price and network security determine each other.
 - [The Microeconomics of Cryptocurrencies](https://doi.org/10.1257/jel.20201593) - Halaburda, Haeringer, Gans and Gandal, *Journal of Economic Literature* (2022). A survey of the economic models behind cryptocurrencies, with much on Bitcoin.
+- [Synthetic Commodity Money](https://www.cato.org/sites/cato.org/files/articles/synthetic-commodity-money.pdf) - Selgin, working paper (2013), later in the *Journal of Financial Stability* (2015). Bitcoin as a money that is scarce like a commodity but has no use other than as money, with supply set by rule rather than by an authority.
+- [Price Fluctuations and the Use of Bitcoin: An Empirical Inquiry](https://www.ecb.europa.eu/press/conferences/shared/pdf/retpaym_150604/polasik_paper.pdf) - Polasik, Piotrowska, Wisniewski, Kotkowski and Lightfoot, ECB retail payments conference paper (2015). How price swings relate to bitcoin's use for payments, with a survey of merchants that accepted it.
+- [The Lightning Network: Turning Bitcoin into Money](https://doi.org/10.26509/frbc-wp-202219) - Divakaruni and Zimmerman, Federal Reserve Bank of Cleveland working paper (2022). Whether Lightning's growth eased congestion and fees on the main chain, making bitcoin more usable as a means of payment.
+- [Do You Even Crypto, Bro? Cryptocurrencies in Household Finance](https://www.nber.org/papers/w31284) - Candia, Coibion, Gorodnichenko and Weber, NBER working paper (2023). Survey evidence on which US households own crypto, why, and how price moves feed into their spending.
+- [The Effects of Cryptocurrency Wealth on Household Consumption and Investment](https://www.jbs.cam.ac.uk/wp-content/uploads/2023/07/2023-ccaf-conference-paper-8-aiello-baker-balyuk-di-maggio-johnson-kotter-williams.pdf) - Aiello, Baker, Balyuk, Di Maggio, Johnson, Kotter and Williams, CCAF conference paper (2023). How much households spend out of gains in crypto wealth, measured from transaction-level account data.
 
 ## Fees, block space and the payment system
 
 - [Monopoly without a Monopolist: An Economic Analysis of the Bitcoin Payment System](https://doi.org/10.1093/restud/rdab014) - Huberman, Leshno and Moallemi, *Review of Economic Studies* (2021). How fees are set when block space is scarce and no one controls supply.
 - [From Mining to Markets: The Evolution of Bitcoin Transaction Fees](https://doi.org/10.1016/j.jfineco.2019.03.004) - Easley, O'Hara and Basu, *Journal of Financial Economics* (2019). Why fees rose as block rewards fell and waiting times grew.
+- [Trends, Tips, Tolls: A Longitudinal Study of Bitcoin Transaction Fees](https://maltemoeser.de/paper/transaction-fees.pdf) - Möser and Böhme, Financial Cryptography workshops (2015). Early fee history, showing that wallet defaults and large services set fee levels more than a market did.
+- [Fees, the Bitcoin Way](https://bancaditalia.gitlab.io/applied-research-team/block-and-fees/) - Benedetti, Catapano, De Sclavis and others, Banca d'Italia applied research team (2020). What drives fees, how much payments of different sizes paid, and how miners fill blocks.
+- [What Drives Bitcoin Fees? Using Segwit to Assess Bitcoin's Long-Run Sustainability](https://www.bankofcanada.ca/2022/01/staff-working-paper-2022-2/) - Brown, Chiu and Koeppl, Bank of Canada staff working paper (2022). Uses SegWit's rise in effective block size to measure how fees respond to block-space supply.
+- [Towards a Functional Fee Market for Cryptocurrencies](https://arxiv.org/abs/1901.06830) - Basu, Easley, O'Hara and Sirer, arXiv (2019). Why the pay-your-bid fee auction is unstable, and an alternative rule tested on 2017 blocks.
+- [Market Power and the Bitcoin Protocol](https://bpb-us-e2.wpmucdn.com/sites.utdallas.edu/dist/8/1090/files/2025/08/Market-Power-and-the-Bitcoin-Protocol.pdf) - Lehar and Parlour, working paper (2025). Evidence that concentrated mining pools leave blocks partly empty and raise the fees users pay.
+- [A Model and Estimation of the Bitcoin Transaction Fee](https://arxiv.org/abs/2604.17183) - Aronoff, Praizner and Sabouri, arXiv (2026). How the trade-off between fee and waiting time explains differences in fees paid by transactions at the same moment.
 
 ## Mining economics and security
 
@@ -41,6 +55,11 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [The Economic Limits of Bitcoin and the Blockchain](https://www.nber.org/papers/w24717) - Budish, NBER working paper (2018). Why the cost of attack ties security spending to the value the system protects.
 - [Beyond the Doomsday Economics of "Proof-of-Work" in Cryptocurrencies](https://www.bis.org/publ/work765.htm) - Auer, BIS working paper (2019). Whether fees alone can pay for security as the block subsidy ends.
 - [Cambridge Bitcoin Electricity Consumption Index](https://ccaf.io/cbnsi/cbeci) - Cambridge Centre for Alternative Finance. Estimates of mining's electricity use, with method notes.
+- [On the Instability of Bitcoin Without the Block Reward](https://www.cs.princeton.edu/~arvindn/publications/mining_CCS.pdf) - Carlsten, Kalodner, Weinberg and Narayanan, ACM CCS (2016). Why miners paid only by fees may gain by forking blocks rich in fees.
+- [Unruly by Design: Fee Volatility and Strategic Attacks in Bitcoin Mining](https://www.nber.org/papers/w35443) - Schär, Thürkauf and Yermack, NBER working paper (2026). Links bigger swings in fees between blocks to more block races, and asks how that grows as the subsidy shrinks.
+- [Funding Bitcoin's Future: Paying for Security as the Block Subsidy Fades](https://www.jbs.cam.ac.uk/wp-content/uploads/2026/10/ccaf-2026-funding-bitcoins-future.pdf) - Cambridge Centre for Alternative Finance (2026). Miner revenue, fee volatility and pool concentration today, with scenarios for paying for security later.
+- [Spatial Analysis of Global Bitcoin Mining](https://doi.org/10.1038/s41598-022-14987-0) - Sun, Jin, Jin, Kong, Peng and Dai, *Scientific Reports* (2022). Where mining was located in 2018-2019, and how it followed energy capacity, price and regulation.
+- [When Cryptomining Comes to Town: High Electricity-use Spillovers to the Local Economy](https://www.nber.org/papers/w31312) - Benetton, Compiani and Morse, NBER working paper (2023). Local costs of mining's electricity demand in upstate New York and in Chinese cities.
 
 ## Empirical studies of the ledger
 
@@ -48,10 +67,19 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [What Are the Main Drivers of the Bitcoin Price?](https://doi.org/10.1371/journal.pone.0123923) - Kristoufek, *PLOS ONE* (2015). Usage, supply and attention as drivers, by wavelet coherence.
 - [The Economics of BitCoin Price Formation](https://doi.org/10.1080/00036846.2015.1109038) - Ciaian, Rajcaniova and Kancs, *Applied Economics* (2016). Supply and demand fundamentals against speculation and attractiveness.
 - [Blockchain Analysis of the Bitcoin Market](https://www.nber.org/papers/w29396) - Makarov and Schoar, NBER working paper (2021). Who holds and moves bitcoin, at the level of intermediaries and large holders.
+- [Analysis of the Bitcoin UTXO Set](https://discovery.ucl.ac.uk/id/eprint/10063357/1/utxo_analysis-v2.pdf) - Delgado-Segura, Pérez-Solà, Navarro-Arribas and Herrera-Joancomartí, Financial Cryptography workshops (2018). A snapshot of every unspent coin in 2017: sizes, ages and types.
+- [Another Coin Bites the Dust: An Analysis of Dust in UTXO-based Cryptocurrencies](https://doi.org/10.1098/rsos.180817) - Pérez-Solà, Delgado-Segura, Navarro-Arribas and Herrera-Joancomartí, *Royal Society Open Science* (2019). How many coins cost more in fees to spend than they hold, and how that changed over time.
+- [Deciphering Bitcoin Blockchain Data by Cohort Analysis](https://doi.org/10.1038/s41597-022-01254-0) - Liu, Zhang and Zhao, *Scientific Data* (2022). Birth, spending and lifespan tables for coins by cohort from 2009 to 2021, published as open data.
+- [Resurrecting Address Clustering in Bitcoin](https://arxiv.org/abs/2107.05749) - Möser and Narayanan, arXiv (2022). A tested way to find change outputs, and how better clustering changes economic measures such as velocity.
+- [Exploring Investor Behavior in Bitcoin: A Study of the Disposition Effect](https://doi.org/10.1007/s42521-023-00086-w) - Schatzmann and Haslhofer, *Digital Finance* (2023). Whether bitcoin holders sell winners faster than losers, measured from the ledger, 2013 to 2021.
 
 ## Policy and central-bank research
 
 - [Cryptocurrencies: Looking Beyond the Hype](https://www.bis.org/publ/arpdf/ar2018e5.htm) - Bank for International Settlements, Annual Economic Report (2018), chapter V. A critical central-bank view of scalability, stability and trust.
+- [The Economics of Digital Currencies](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q3/the-economics-of-digital-currencies) - Ali, Barrdear, Clews and Southgate, Bank of England *Quarterly Bulletin* (2014 Q3). How far bitcoin works as money, and whether it posed risks to monetary or financial stability.
+- [Decrypting New Age International Capital Flows](https://www.nber.org/papers/w29337) - Graf von Luckner, Reinhart and Rogoff, NBER working paper (2021). Peer-to-peer trades that use bitcoin to move money between currencies and across borders, including under capital controls.
+- [How Strong Are International Standards in Practice? Evidence from Cryptocurrency Transactions](https://www.cambridge.org/core/journals/political-science-research-and-methods/article/how-strong-are-international-standards-in-practice-evidence-from-cryptocurrency-transactions/451D0F9F954B11D94B1B82ED826C2DFE) - Nershi, *Political Science Research and Methods* (2025). Trades bunching just below identity-check thresholds at exchanges, as a measure of how anti-money-laundering rules work.
+- [Two Legal Tenders, No Currency: El Salvador's Bitcoin Adoption](https://doi.org/10.1016/j.peg.2025.100045) - Boos and Grigera, *Progress in Economic Geography* (2025). The costs and outcomes of making bitcoin legal tender in a dollarised economy, 2021 to 2025.
 
 ## Open data and tools
 
@@ -59,16 +87,25 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [mempool.space](https://mempool.space/) - Open-source explorer for blocks, transactions, fees and the mempool, with a public API.
 - [Bitview](https://bitview.space/) - Free on-chain series from a full node (holder cohorts, supply by age, fees, mining), with an API.
 - [FRED: Coinbase Bitcoin price](https://fred.stlouisfed.org/series/CBBTCUSD) - A daily bitcoin price series in the Federal Reserve Bank of St. Louis database.
+- [Open Bitcoin Metrics](https://arxiv.org/abs/2607.03124) - Llanos (2026). Open daily series computed from a full node for 2009 to 2026 (fees, issuance, coin-days destroyed, dormancy), with code to rebuild them.
+- [Esplora](https://github.com/Blockstream/esplora) - Open-source (MIT) block explorer and HTTP API that can be run on your own node.
+- [Google BigQuery: Bitcoin dataset](https://console.cloud.google.com/marketplace/product/bitcoin/crypto-bitcoin) - The full ledger as SQL tables of blocks, transactions, inputs and outputs. Needs a Google Cloud account; the dataset is covered by BigQuery's free 1 TB of queries a month.
+- [Clark Moody Bitcoin Dashboard](https://bitcoin.clarkmoody.com/) - A one-page live view of network, fee, mining and supply figures.
+- [Lightning Network gossip archive](https://github.com/lnresearch/topology) - lnresearch (Decker). Archived public Lightning gossip messages: channel openings, closings, capacities and fee policies.
+- [Amboss Lightning channel events](https://huggingface.co/datasets/Amboss-Tech/ln-gossip) - Hugging Face (CC BY 4.0). About 693,000 Lightning channel openings and closings with capacity and fee policy.
 
 ## From The Economic Node
 
-Our own studies, each with its data (CC0), code and method fixed in advance. Listed separately so they are easy to tell apart from the independent work above.
+Our own work, listed separately so it is easy to tell apart from the independent work above. Every study comes with its data (CC0), code and a method fixed in advance.
 
-- [Does anyone price in bitcoin?](https://theeconomicnode.com/research/does-anyone-price-in-bitcoin/) - Round amounts in dollars and in bitcoin across the full ledger, 2010 to 2026.
-- [Small bitcoin coins are spent more often](https://theeconomicnode.com/research/small-bitcoin-coins-are-spent-more-often/) - Spending of small and large coins against what their age predicts.
-- [Big bitcoin coins move faster, but the gap has narrowed](https://theeconomicnode.com/research/big-bitcoin-coins-move-faster-but-the-gap-has-narrowed/) - Turnover by coin size across three periods.
-- [When bitcoin blocks come slower, fees rise](https://theeconomicnode.com/research/when-bitcoin-blocks-come-slower-fees-rise/) - How block supply moves the fee market.
-- [Charts, free to reuse](https://theeconomicnode.com/charts/) - Every chart from the studies, CC BY 4.0.
+- [Research register](https://theeconomicnode.com/research/) - Every study and methods note we have published, with its finding and status.
+- [Charts](https://theeconomicnode.com/charts/) - Every chart from the studies, grouped by topic, free to reuse under CC BY 4.0.
+- [Data for teaching and research](https://theeconomicnode.com/data/) - Each study's CSV files with column descriptions, open questions and Python and R starter code, all CC0.
+- [Data API](https://theeconomicnode.com/data/index.json) - Static, versioned JSON, CSV and Parquet files for every published dataset, with a Frictionless datapackage.json each; no key.
+- [Bitcoin economics research index](https://theeconomicnode.com/research-index/) - Outside papers and reports, each read in full and summarised: what it found, how and on what data.
+- [Methods](https://theeconomicnode.com/methods/) - How the studies are run, and methods notes on what a full node can and cannot tell us.
+- [Research program](https://theeconomicnode.com/releases/) - The questions being worked on now and what comes next.
+- [Podcast](https://theeconomicnode.com/podcast/) - Each study read aloud (AI voice, disclosed).
 
 ## Contributing
 
