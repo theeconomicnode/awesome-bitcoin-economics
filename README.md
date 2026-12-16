@@ -89,10 +89,10 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [FRED: Coinbase Bitcoin price](https://fred.stlouisfed.org/series/CBBTCUSD) - A daily bitcoin price series in the Federal Reserve Bank of St. Louis database.
 - [Open Bitcoin Metrics](https://arxiv.org/abs/2607.03124) - Llanos (2026). Open daily series computed from a full node for 2009 to 2026 (fees, issuance, coin-days destroyed, dormancy), with code to rebuild them.
 - [Esplora](https://github.com/Blockstream/esplora) - Open-source (MIT) block explorer and HTTP API that can be run on your own node.
-- [Google BigQuery: Bitcoin dataset](https://console.cloud.google.com/marketplace/product/bitcoin/crypto-bitcoin) - The full ledger as SQL tables of blocks, transactions, inputs and outputs. Needs a Google Cloud account; queries within its free monthly allowance cost nothing.
+- [Google BigQuery: Bitcoin dataset](https://console.cloud.google.com/marketplace/product/bitcoin/crypto-bitcoin) - The full ledger as SQL tables of blocks, transactions, inputs and outputs. Needs a Google Cloud account; the dataset is covered by BigQuery's free 1 TB of queries a month.
 - [mempool research](https://research.mempool.space/) - Free long-form reports from the mempool.space team on the unspent-coin set, empty blocks and mining.
 - [Clark Moody Bitcoin Dashboard](https://bitcoin.clarkmoody.com/) - A one-page live view of network, fee, mining and supply figures.
-- [Lightning Network gossip archive](https://doi.org/10.5281/zenodo.4088530) - lnresearch, Zenodo (MIT). Raw public Lightning gossip: channel openings, closings, capacities and fee policies.
+- [Lightning Network gossip archive](https://github.com/lnresearch/topology) - lnresearch (Decker). Archived public Lightning gossip messages: channel openings, closings, capacities and fee policies.
 - [Amboss Lightning channel events](https://huggingface.co/datasets/Amboss-Tech/ln-gossip) - Hugging Face (CC BY 4.0). About 693,000 Lightning channel openings and closings with capacity and fee policy.
 
 ## From The Economic Node
