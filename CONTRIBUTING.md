@@ -8,4 +8,4 @@ Thank you for suggesting something. To keep the list useful:
 - **No personal data.** Don't add material that identifies private individuals or addresses.
 - **Format:** `- [Title](link) - Authors or publisher, *Venue* (year). One sentence.` Add it at the end of the right section, one entry per pull request, and check the link works.
 
-Work from The Economic Node goes only in its own section.
+Work from The Economic Node goes only in its own section. Academic papers and reports that are already in our [research index](https://theeconomicnode.com/research-index/) are not listed here; suggest new papers for the index instead, and they will be read in full before they are added.
