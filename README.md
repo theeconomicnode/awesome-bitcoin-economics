@@ -48,7 +48,6 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [The Bitcoin Mining Game](https://ledger.pitt.edu/ojs/ledger/article/view/13) - Houy, *Ledger* (2016). Mining as a race between miners of different sizes, and whether they have reason to include transactions.
 - [Market Structure in Bitcoin Mining](https://www.nber.org/papers/w24242) - Ma, Gans and Tourky, NBER working paper (2018). Mining as a race in which free entry, not the number of miners, sets how many resources are used.
 - [The Carbon Footprint of Bitcoin](https://ceepr.mit.edu/workingpaper/the-carbon-footprint-of-bitcoin/) - Stoll, Klaaßen and Gallersdörfer, MIT CEEPR working paper (2018), later in *Joule* (2019). Electricity use and emissions estimated from mining hardware and miners' locations.
-- [Cambridge Bitcoin Mining Map](https://ccaf.io/cbnsi/cbeci/mining_map) - Cambridge Centre for Alternative Finance. Estimated share of hashrate by country over time, with its method.
 - [The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments](https://lightning.network/lightning-network-paper.pdf) - Poon and Dryja (2016). The design of payment channels that settle on the main chain only when they open and close.
 
 ## Studies of the ledger
@@ -72,6 +71,7 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 
 ## Data and dashboards
 
+- [Bitview](https://bitview.space/) - Free hosted on-chain data from a full node: thousands of daily and per-block series on supply by coin age, holders, realized value, fees, mining and the unspent-output set, plus a daily US-dollar price. Series CC BY 4.0, with a public API. One of the data sources our studies use.
 - [mempool.space](https://mempool.space/) - Open-source explorer for blocks, transactions, fees and the mempool, with a public API.
 - [FRED: Coinbase Bitcoin price](https://fred.stlouisfed.org/series/CBBTCUSD) - A daily bitcoin price series in the Federal Reserve Bank of St. Louis database.
 - [Google BigQuery: Bitcoin dataset](https://console.cloud.google.com/marketplace/product/bitcoin/crypto-bitcoin) - The full ledger as SQL tables of blocks, transactions, inputs and outputs. Needs a Google Cloud account; the dataset is covered by BigQuery's free 1 TB of queries a month.
@@ -81,15 +81,31 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [miningpool.observer](https://miningpool.observer/) - b10c. Compares the blocks pools actually mine with the blocks a standard node would have built, showing missing and conflicting transactions.
 - [Johoe's Bitcoin Mempool Statistics](https://mempool.jhoenicke.de/) - Hoenicke. Long history of the mempool by fee level, from the operator's own node; open source, no ads.
 - [mempool.space Lightning dashboard](https://mempool.space/lightning) - Live and historical Lightning Network capacity, channels, nodes and fees.
+- [Cambridge Bitcoin Mining Map](https://ccaf.io/cbnsi/cbeci/mining_map) - Cambridge Centre for Alternative Finance. Estimated share of hashrate by country over time, with its method.
+- [mempool.space mining dashboard](https://mempool.space/mining) - Hashrate, difficulty adjustments, block rewards and fees, and each pool's share of blocks.
+- [Bitcoin network hashrate charts](https://bitcoin.sipa.be/) - sipa. Long-run charts of total hashrate, cumulative work and its growth rate, from the full history of the chain.
+- [KIT Bitcoin network monitoring](https://www.dsn.kastel.kit.edu/bitcoin/) - Decentralized Systems and Network Services group, Karlsruhe Institute of Technology. Measurements of the peer-to-peer network (reachable nodes, software versions, how fast blocks and transactions spread), with raw data under CC BY 4.0.
+- [ForkMonitor](https://forkmonitor.info/) - Watches nodes running different software versions and flags chain splits, stale blocks and inflation-check failures as they happen.
+- [Fork Observer](https://fork.observer/) - b10c. Open-source monitor of stale blocks and short forks seen by a set of nodes, with RSS feeds.
+- [Statoshi](https://statoshi.info/) - Public Grafana dashboards from an instrumented Bitcoin Core node: peers, mempool, bandwidth, validation timing and UTXO set stats.
+- [Bitcoin Energy Consumption Index](https://digiconomist.net/bitcoin-energy-consumption) - Digiconomist. An economic estimate of mining's electricity use, carbon and e-waste, a more critical counterpart to Cambridge's figures.
+- [BTC Map](https://btcmap.org/) - A community map of merchants that accept bitcoin, kept as open data in OpenStreetMap, with statistics on how listings change over time.
 
 ## Software
 
-- [Bitcoin Core](https://bitcoincore.org/) - The reference full node. Running one is the most direct way to get the full ledger.
+- [Bitcoin Core](https://bitcoincore.org/) - The reference full node. Running one is the most direct way to get the full ledger, and it is where our studies' chain data comes from.
 - [Esplora](https://github.com/Blockstream/esplora) - Open-source (MIT) block explorer and HTTP API that can be run on your own node.
 - [BlockSci](https://github.com/citp/BlockSci) - Kalodner and others, Princeton (USENIX Security 2020). An open-source platform for fast analysis of the full ledger, with a [paper](https://www.usenix.org/conference/usenixsecurity20/presentation/kalodner) on its design and uses.
-- [Bitcoin Research Kit](https://github.com/bitcoinresearchkit/brk) - Open-source (MIT) code that computes on-chain series from your own node; it runs the free hosted [Bitview](https://bitview.space/).
+- [Bitcoin Research Kit](https://github.com/bitcoinresearchkit/brk) - Open-source (MIT) code that computes on-chain series from your own node; it runs the free hosted Bitview (listed under Data and dashboards).
+- [OpenTimestamps](https://opentimestamps.org/) - Free, open-source timestamping that anchors a file's hash in a Bitcoin block, so anyone can check it existed by a given date. We use it to timestamp our study protocols before the data is analysed.
 - [BTC RPC Explorer](https://github.com/janoside/btc-rpc-explorer) - A self-hosted block explorer that runs on your own Bitcoin Core node.
 - [mempool (source code)](https://github.com/mempool/mempool) - The open-source (AGPL-3.0) code behind mempool.space, for running your own mempool explorer and API.
+- [electrs](https://github.com/romanz/electrs) - An efficient indexing server for the full ledger that runs beside your own node, used by many wallets and explorers.
+- [bitcoin-utxo-dump](https://github.com/in3rsha/bitcoin-utxo-dump) - Reads Bitcoin Core's chainstate and writes every unspent coin to CSV for analysis.
+- [python-bitcoin-blockchain-parser](https://github.com/alecalve/python-bitcoin-blockchain-parser) - A Python library that reads Bitcoin Core's raw block files directly, for analysis without the node's RPC.
+- [SimLN](https://github.com/bitcoin-dev-project/sim-ln) - Generates realistic payment activity on a Lightning network, real or simulated, to study routing and liquidity.
+- [CLoTH](https://github.com/marcono/cloth) - A Lightning Network payment simulator used in research on routing success and fees.
+- [Warnet](https://github.com/bitcoin-dev-project/warnet) - Runs large networks of Bitcoin nodes in simulation to observe how the network behaves as a whole.
 
 ## Books and courses
 
@@ -97,12 +113,19 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) - Antonopoulos and Harding, third edition (2023). The standard technical book on how Bitcoin works, free to read under CC BY-SA 4.0.
 - [Blockchain and Money](https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/) - Gensler, MIT OpenCourseWare (2018). A graduate course with free lecture videos, starting from money, ledgers and Bitcoin.
 - [Learning Bitcoin from the Command Line](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line) - Blockchain Commons. A free hands-on course in running a node and making transactions with Bitcoin Core.
+- [Mastering the Lightning Network](https://github.com/lnbook/lnbook) - Antonopoulos, Osuntokun and Pickhardt (2021). How payment channels and routing work, free to read under CC BY-SA 4.0.
+- [Bitcoin and Cryptocurrency Technologies (course)](https://www.coursera.org/learn/cryptocurrency) - Narayanan and others, Princeton University on Coursera. The video course that goes with the textbook above, free to audit.
+- [Bitcoin Protocol Development seminars](https://chaincode.gitbook.io/seminars/bitcoin-protocol-development) - Chaincode Labs. A free reading curriculum on how Bitcoin's protocol works and why it was designed that way.
+- [Bitcoin Developer Guide](https://developer.bitcoin.org/devguide/) - bitcoin.org. Reference documentation on blocks, transactions, wallets, mining and the peer-to-peer network.
 
 ## Following the research
 
 - [Satoshi Nakamoto Institute library](https://nakamotoinstitute.org/library/) - A free library of Bitcoin's founding texts and earlier writing on money, from cypherpunk proposals to Austrian monetary theory.
 - [Bitcoin Optech](https://bitcoinops.org/) - A weekly newsletter and topic index on changes to Bitcoin software, including fee and block-space features such as fee bumping.
 - [Delving Bitcoin](https://delvingbitcoin.org/) - A public forum for detailed protocol discussion, with an Economics category.
+- [Bitcoin Development Mailing List](https://groups.google.com/g/bitcoindev) - Where protocol changes, including fee and mining rules, are proposed and argued; archives go back to 2011.
+- [MIT Digital Currency Initiative](https://www.dci.mit.edu/) - A university research group working on Bitcoin's protocol and security, with free publications and a newsletter.
+- [Bitcoin Stack Exchange](https://bitcoin.stackexchange.com/) - Questions and answers on how Bitcoin works, from fee estimation to mining, written by developers and users.
 
 ## From The Economic Node
 
