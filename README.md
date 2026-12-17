@@ -49,6 +49,7 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [Market Structure in Bitcoin Mining](https://www.nber.org/papers/w24242) - Ma, Gans and Tourky, NBER working paper (2018). Mining as a race in which free entry, not the number of miners, sets how many resources are used.
 - [The Carbon Footprint of Bitcoin](https://ceepr.mit.edu/workingpaper/the-carbon-footprint-of-bitcoin/) - Stoll, Klaaßen and Gallersdörfer, MIT CEEPR working paper (2018), later in *Joule* (2019). Electricity use and emissions estimated from mining hardware and miners' locations.
 - [The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments](https://lightning.network/lightning-network-paper.pdf) - Poon and Dryja (2016). The design of payment channels that settle on the main chain only when they open and close.
+- [Cambridge Digital Mining Industry Report](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/cambridge-digital-mining-industry-report/) - Cambridge Centre for Alternative Finance (2025). A survey of 49 mining firms, about half the network's hashrate, on power sources and costs, hardware and its retirement, financing and moves into AI computing.
 
 ## Studies of the ledger
 
