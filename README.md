@@ -71,6 +71,7 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 
 ## Data and dashboards
 
+- [Bitview](https://bitview.space/) - Free hosted on-chain data from a full node: thousands of daily and per-block series on supply by coin age, holders, realized value, fees, mining and the unspent-output set, plus a daily US-dollar price. Series CC BY 4.0, with a public API. One of the data sources our studies use.
 - [mempool.space](https://mempool.space/) - Open-source explorer for blocks, transactions, fees and the mempool, with a public API.
 - [FRED: Coinbase Bitcoin price](https://fred.stlouisfed.org/series/CBBTCUSD) - A daily bitcoin price series in the Federal Reserve Bank of St. Louis database.
 - [Google BigQuery: Bitcoin dataset](https://console.cloud.google.com/marketplace/product/bitcoin/crypto-bitcoin) - The full ledger as SQL tables of blocks, transactions, inputs and outputs. Needs a Google Cloud account; the dataset is covered by BigQuery's free 1 TB of queries a month.
@@ -92,10 +93,11 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 
 ## Software
 
-- [Bitcoin Core](https://bitcoincore.org/) - The reference full node. Running one is the most direct way to get the full ledger.
+- [Bitcoin Core](https://bitcoincore.org/) - The reference full node. Running one is the most direct way to get the full ledger, and it is where our studies' chain data comes from.
 - [Esplora](https://github.com/Blockstream/esplora) - Open-source (MIT) block explorer and HTTP API that can be run on your own node.
 - [BlockSci](https://github.com/citp/BlockSci) - Kalodner and others, Princeton (USENIX Security 2020). An open-source platform for fast analysis of the full ledger, with a [paper](https://www.usenix.org/conference/usenixsecurity20/presentation/kalodner) on its design and uses.
-- [Bitcoin Research Kit](https://github.com/bitcoinresearchkit/brk) - Open-source (MIT) code that computes on-chain series from your own node; it runs the free hosted [Bitview](https://bitview.space/).
+- [Bitcoin Research Kit](https://github.com/bitcoinresearchkit/brk) - Open-source (MIT) code that computes on-chain series from your own node; it runs the free hosted Bitview (listed under Data and dashboards).
+- [OpenTimestamps](https://opentimestamps.org/) - Free, open-source timestamping that anchors a file's hash in a Bitcoin block, so anyone can check it existed by a given date. We use it to timestamp our study protocols before the data is analysed.
 - [BTC RPC Explorer](https://github.com/janoside/btc-rpc-explorer) - A self-hosted block explorer that runs on your own Bitcoin Core node.
 - [mempool (source code)](https://github.com/mempool/mempool) - The open-source (AGPL-3.0) code behind mempool.space, for running your own mempool explorer and API.
 - [electrs](https://github.com/romanz/electrs) - An efficient indexing server for the full ledger that runs beside your own node, used by many wallets and explorers.
