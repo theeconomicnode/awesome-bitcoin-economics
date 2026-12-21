@@ -98,7 +98,7 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [Esplora](https://github.com/Blockstream/esplora) - Open-source (MIT) block explorer and HTTP API that can be run on your own node.
 - [BlockSci](https://github.com/citp/BlockSci) - Kalodner and others, Princeton (USENIX Security 2020). An open-source platform for fast analysis of the full ledger, with a [paper](https://www.usenix.org/conference/usenixsecurity20/presentation/kalodner) on its design and uses.
 - [Bitcoin Research Kit](https://github.com/bitcoinresearchkit/brk) - Open-source (MIT) code that computes on-chain series from your own node; it runs the free hosted Bitview (listed under Data and dashboards).
-- [OpenTimestamps](https://opentimestamps.org/) - Free, open-source timestamping that anchors a file's hash in a Bitcoin block, so anyone can check it existed by a given date. We use it to prove our study plans were written down before we looked at the data.
+- [OpenTimestamps](https://opentimestamps.org/) - Free, open-source timestamping that anchors a file's hash in a Bitcoin block, so anyone can check it existed by a given date. We use it to show our study plans were dated before the test was run.
 - [BTC RPC Explorer](https://github.com/janoside/btc-rpc-explorer) - A self-hosted block explorer that runs on your own Bitcoin Core node.
 - [mempool (source code)](https://github.com/mempool/mempool) - The open-source (AGPL-3.0) code behind mempool.space, for running your own mempool explorer and API.
 - [electrs](https://github.com/romanz/electrs) - An efficient indexing server for the full ledger that runs beside your own node, used by many wallets and explorers.
@@ -130,7 +130,7 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 
 ## From The Economic Node
 
-Our own work, listed separately so it is easy to tell apart from the independent work above. Every study comes with its open data (CC0), its code, and a plan written down before the data was looked at.
+Our own work, listed separately so it is easy to tell apart from the independent work above. Every study comes with its open data (CC0), its code, and a plan written down before the test was run.
 
 - [Research register](https://theeconomicnode.com/research/) - Every study and methods note we have published, with what it found and how solid that is.
 - [Charts](https://theeconomicnode.com/charts/) - Every chart from the studies, grouped by topic, free to reuse under CC BY 4.0.
