@@ -1,8 +1,8 @@
 # Awesome Bitcoin Economics [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of research, data and writing on Bitcoin as an economic system: money, payments, fees, saving, the economics of mining and what the public ledger reveals about behaviour.
+> A curated list of research, data and writing on Bitcoin as an economic system: money, payments, fees, saving, the economics of mining and what the public ledger reveals about behavior.
 
-Bitcoin only. No price predictions, trading or investment material. Entries are chosen for what they help a reader understand, not for their conclusions: critical work is as welcome as favourable work. Maintained by [The Economic Node](https://theeconomicnode.com/), an independent research project; our own work is listed in its own section so it is easy to skip.
+Bitcoin only. No price predictions, trading or investment material. Entries are chosen for what they help a reader understand, not for their conclusions: critical work is as welcome as favorable work. Maintained by [The Economic Node](https://theeconomicnode.com/), an independent research project; our own work is listed in its own section so it is easy to skip.
 
 **Looking for academic papers?** Our [Bitcoin economics research index](https://theeconomicnode.com/research-index/) lists the papers and reports we have read in full, each with notes on what it found, how and on what data. This list does not repeat them: it covers the data, tools, dashboards, books and courses, founding essays, central-bank reports and other work that sits outside the index.
 
@@ -22,7 +22,7 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 
 ## Start here
 
-- [Innovations in Payment Technologies and the Emergence of Digital Currencies](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q3/innovations-in-payment-technologies-and-the-emergence-of-digital-currencies) - Ali, Barrdear, Clews and Southgate, Bank of England *Quarterly Bulletin* (2014 Q3). A plain introduction to how Bitcoin combines a new money with a decentralised payment system.
+- [Innovations in Payment Technologies and the Emergence of Digital Currencies](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q3/innovations-in-payment-technologies-and-the-emergence-of-digital-currencies) - Ali, Barrdear, Clews and Southgate, Bank of England *Quarterly Bulletin* (2014 Q3). A plain introduction to how Bitcoin combines a new money with a decentralized payment system.
 - [Bitcoin's Academic Pedigree](https://queue.acm.org/detail.cfm?id=3136559) - Narayanan and Clark, *ACM Queue* (2017). Where Bitcoin's parts came from in earlier research, and what was new in putting them together.
 - [Shelling Out: The Origins of Money](https://nakamotoinstitute.org/library/shelling-out/) - Szabo (2002), Satoshi Nakamoto Institute. Why collectibles became early money, an essay that shaped many Bitcoin designers' ideas of what money is.
 - [Money, Blockchains, and Social Scalability](https://nakamotoinstitute.org/library/money-blockchains-and-social-scalability/) - Szabo (2017), Satoshi Nakamoto Institute. Why Bitcoin spends heavily on computation to cut the need for trust between strangers.
@@ -36,7 +36,7 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [Bit Gold](https://nakamotoinstitute.org/library/bit-gold/) - Szabo (2005), Satoshi Nakamoto Institute. A proposal for unforgeably costly digital money, the closest design precursor to Bitcoin.
 - [Economics of Bitcoin: Is Bitcoin an Alternative to Fiat Currencies and Gold?](https://nakamotoinstitute.org/library/economics-of-bitcoin/) - Šurda, master's thesis (2012), Satoshi Nakamoto Institute. An early economic analysis of whether bitcoin can compete with state money and gold.
 - [The Market for Cryptocurrencies](https://www.mercatus.org/hayekprogram/research/journal-articles/market-cryptocurrencies) - White, *Cato Journal* (2015). Why bitcoin gained value through a fixed, publicly recorded supply rather than the redeemability economists expected of private money.
-- [Bitcoin Will Bite the Dust](https://www.cato.org/cato-journal/springsummer-2015/bitcoin-will-bite-dust) - Dowd and Hutchinson, *Cato Journal* (2015). A sceptical case that mining tends to monopoly, undermining the trust the system depends on.
+- [Bitcoin Will Bite the Dust](https://www.cato.org/cato-journal/springsummer-2015/bitcoin-will-bite-dust) - Dowd and Hutchinson, *Cato Journal* (2015). A skeptical case that mining tends to monopoly, undermining the trust the system depends on.
 - [Commodity, Scarcity, and Monetary Value Theory in Light of Bitcoin](https://nakamotoinstitute.org/library/commodity-scarcity-and-monetary-value-theory-in-light-of-bitcoin/) - Graf (2015), Satoshi Nakamoto Institute. Bitcoin as a scarce digital commodity, and what that means for theories of how money gets its value.
 - [Bitcoin, the Regression Theorem, and the Emergence of a New Medium of Exchange](https://mises.org/quarterly-journal-austrian-economics/bitcoin-regression-theorem-and-emergence-new-medium-exchange) - Davidson and Block, *Quarterly Journal of Austrian Economics* (2015). Whether Mises's account of how money arises rules bitcoin out, and why the authors think it does not.
 - [Bitcoin as Private Fiat: The Regression Theorem and the Limits of Nonanchored Digital Assets](https://mises.org/quarterly-journal-austrian-economics/bitcoin-private-fiat-regression-theorem-and-limits-nonanchored-digital-assets) - Arbulú, *Quarterly Journal of Austrian Economics* (2026). A critical reply: without non-monetary demand, bitcoin's value rests on expectations of continued acceptance.
@@ -98,7 +98,7 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 - [Esplora](https://github.com/Blockstream/esplora) - Open-source (MIT) block explorer and HTTP API that can be run on your own node.
 - [BlockSci](https://github.com/citp/BlockSci) - Kalodner and others, Princeton (USENIX Security 2020). An open-source platform for fast analysis of the full ledger, with a [paper](https://www.usenix.org/conference/usenixsecurity20/presentation/kalodner) on its design and uses.
 - [Bitcoin Research Kit](https://github.com/bitcoinresearchkit/brk) - Open-source (MIT) code that computes on-chain series from your own node; it runs the free hosted Bitview (listed under Data and dashboards).
-- [OpenTimestamps](https://opentimestamps.org/) - Free, open-source timestamping that anchors a file's hash in a Bitcoin block, so anyone can check it existed by a given date. We use it to timestamp our study protocols before the data is analysed.
+- [OpenTimestamps](https://opentimestamps.org/) - Free, open-source timestamping that anchors a file's hash in a Bitcoin block, so anyone can check it existed by a given date. We use it to prove our study plans were written down before we looked at the data.
 - [BTC RPC Explorer](https://github.com/janoside/btc-rpc-explorer) - A self-hosted block explorer that runs on your own Bitcoin Core node.
 - [mempool (source code)](https://github.com/mempool/mempool) - The open-source (AGPL-3.0) code behind mempool.space, for running your own mempool explorer and API.
 - [electrs](https://github.com/romanz/electrs) - An efficient indexing server for the full ledger that runs beside your own node, used by many wallets and explorers.
@@ -130,22 +130,22 @@ Bitcoin only. No price predictions, trading or investment material. Entries are 
 
 ## From The Economic Node
 
-Our own work, listed separately so it is easy to tell apart from the independent work above. Every study comes with its data (CC0), code and a method fixed in advance.
+Our own work, listed separately so it is easy to tell apart from the independent work above. Every study comes with its open data (CC0), its code, and a plan written down before the data was looked at.
 
-- [Research register](https://theeconomicnode.com/research/) - Every study and methods note we have published, with its finding and status.
+- [Research register](https://theeconomicnode.com/research/) - Every study and methods note we have published, with what it found and how solid that is.
 - [Charts](https://theeconomicnode.com/charts/) - Every chart from the studies, grouped by topic, free to reuse under CC BY 4.0.
 - [Data for teaching and research](https://theeconomicnode.com/data/) - Each study's CSV files with column descriptions, open questions and Python and R starter code, all CC0.
-- [Data API](https://theeconomicnode.com/data/index.json) - Static, versioned JSON, CSV and Parquet files for every published dataset, with a Frictionless datapackage.json each; no key.
+- [Data API](https://theeconomicnode.com/data/index.json) - Every published dataset as JSON, CSV and Parquet files, each with a datapackage.json that describes its columns. Free, with no key.
 - [Bitcoin economics research index](https://theeconomicnode.com/research-index/) - The academic papers and reports on Bitcoin's economics that we have read in full, each with notes on what it found, how and on what data. Papers listed there are not repeated in this list.
-- [Methods](https://theeconomicnode.com/methods/) - How the studies are run, and methods notes on what a full node can and cannot tell us.
-- [Research program](https://theeconomicnode.com/releases/) - The questions being worked on now and what comes next.
+- [Methods](https://theeconomicnode.com/methods/) - How we run the studies, and plain notes on what a full node can and cannot tell us.
+- [Research program](https://theeconomicnode.com/releases/) - The questions we are working on now and what comes next.
 - [Podcast](https://theeconomicnode.com/podcast/) - Each study read aloud (AI voice, disclosed).
 
 ## Contributing
 
 Suggestions are welcome: open a pull request or an issue. Please read the [contribution guidelines](CONTRIBUTING.md) first. An entry needs to be about Bitcoin's economics, openly readable (or with an open version), and described in one neutral sentence.
 
-## Licence
+## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
